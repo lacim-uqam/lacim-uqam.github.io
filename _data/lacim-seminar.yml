@@ -12,9 +12,10 @@
 
 - speaker: Mélodie Lapointe
   affiliation: Université du Québec à Chicoutimi
-  title: TBA
+  title: Une version q-analogue de la conjecture d'injectivité de Markoff
   date: 2026-12-04
   abstract: >
+    Les éléments dans les triplets de Markoff sont donnés par les coefficients dans un produit de matrices correspondant à un mot de Christoffel. La conjecture d'injectivité de Markoff est équivalente à l'injectivité de cette fonction sur l’ensemble des mots de Christoffel. Je proposerai une version q-analogue de ce produit de matrice basée sur les q-analogues des nombres rationnels proposés par Leclere and Morier-Genoud (2021). Je présenterai une démonstration de l’injectivité de la version q-analogue sur les mots de Christoffel. En plus, je discuterai des limites de ce résultat, qui ne permet pas de résoudre la conjecture d'injectivité de Markoff. Travail en collaboration avec Sébastien Labbé et Wolfgang Steiner.
 
 - speaker: Christophe Hohlweg
   affiliation: LACIM
