@@ -1,20 +1,24 @@
 - speaker: Deepanshu Prassad
   affiliation: Carleton University
-  title: TBA
+  title: Quiver semi-invariants and some of its application in algebraic combinatorics
   date: 2026-12-18
   abstract: >
+    We will begin with a brief introduction to quiver representations. Given a dimension vector, we will define the corresponding representation space of a quiver, together with the action of a linear algebraic group, and use this framework to introduce the ring of semi-invariants. We will then examine how the geometry of the representation space, particularly the codimensions of its orbits, influences the structure of the semi-invariant ring.
+    Finally, we will explore how these rings provide a framework for studying classical representation-theoretic quantities, such as Kostka coefficients and, more generally, Littlewood–Richardson coefficients. This perspective will lead us to a discussion of the King–Tollu–Toumazet conjecture.
 
 - speaker: Jinting Liang
   affiliation: University of British Columbia
-  title: TBA
+  title: Log-concavity and log-convexity via distributive lattices
   date: 2026-12-11
-  abstract: >
+  abstract: > 
+    The FKG inequality is a powerful tool for proving inequalities in distributive lattices. We show how a special case, which we call the Order Ideal Lemma, can be used to demonstrate a wide array of log-concavity and log-convexity results in a combinatorial manner. We use the Order Ideal Lemma to prove log-concavity and log-convexity of various sequences involving binomial coefficients, Catalan numbers, Fibonacci numbers, Stirling numbers of the second kind, order polynomials, and more. In the process we define some new and interesting distributive lattices. This is joint work with Bruce Sagan.
 
 - speaker: Mélodie Lapointe
   affiliation: Université du Québec à Chicoutimi
-  title: TBA
+  title: Une version q-analogue de la conjecture d'injectivité de Markoff
   date: 2026-12-04
   abstract: >
+    Les éléments dans les triplets de Markoff sont donnés par les coefficients dans un produit de matrices correspondant à un mot de Christoffel. La conjecture d'injectivité de Markoff est équivalente à l'injectivité de cette fonction sur l’ensemble des mots de Christoffel. Je proposerai une version q-analogue de ce produit de matrice basée sur les q-analogues des nombres rationnels proposés par Leclere and Morier-Genoud (2021). Je présenterai une démonstration de l’injectivité de la version q-analogue sur les mots de Christoffel. En plus, je discuterai des limites de ce résultat, qui ne permet pas de résoudre la conjecture d'injectivité de Markoff. Travail en collaboration avec Sébastien Labbé et Wolfgang Steiner.
 
 - speaker: Christophe Hohlweg
   affiliation: LACIM
